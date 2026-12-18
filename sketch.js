@@ -13,8 +13,8 @@ let imgX, imgY, imgW, imgH;
 let particles = [];
 
 function preload() {
-  img1 = loadImage("c1.jpg");
-  img2 = loadImage("c2.jpg");
+  img1 = loadImage("c1.png");
+  img2 = loadImage("c2.png");
 }
 
 function setup() {
